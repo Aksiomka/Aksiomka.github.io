@@ -58,7 +58,7 @@
 	</url>
 	<url>
 		<loc>https://gladysheva-art.ru/img/art/List.webp</loc>
-		<lastmod>2026-10-17T20:18:04+03:00</lastmod>
+		<lastmod>2026-10-17T20:18:42+03:00</lastmod>
 	</url>
 	<url>
 		<loc>https://gladysheva-art.ru/img/art/Magic%20Swamp.webp</loc>
@@ -82,7 +82,7 @@
 	</url>
 	<url>
 		<loc>https://gladysheva-art.ru/img/art/Pool.webp</loc>
-		<lastmod>2026-10-17T20:18:04+03:00</lastmod>
+		<lastmod>2026-10-17T20:18:42+03:00</lastmod>
 	</url>
 	<url>
 		<loc>https://gladysheva-art.ru/img/art/Rejections.webp</loc>
@@ -139,6 +139,10 @@
 	<url>
 		<loc>https://gladysheva-art.ru/img/art/Unappreciated.webp</loc>
 		<lastmod>2025-04-22T22:59:22+03:00</lastmod>
+	</url>
+	<url>
+		<loc>https://gladysheva-art.ru/img/art/Usage.webp</loc>
+		<lastmod>2026-11-03T13:02:05+03:00</lastmod>
 	</url>
 	<url>
 		<loc>https://gladysheva-art.ru/img/art/Wings.webp</loc>
@@ -258,11 +262,11 @@
 	</url>
 	<url>
 		<loc>https://gladysheva-art.ru/img/art/preview/List.webp</loc>
-		<lastmod>2026-10-17T20:18:04+03:00</lastmod>
+		<lastmod>2026-10-17T20:18:42+03:00</lastmod>
 	</url>
 	<url>
 		<loc>https://gladysheva-art.ru/img/art/preview/List_middle.webp</loc>
-		<lastmod>2026-10-17T20:18:04+03:00</lastmod>
+		<lastmod>2026-10-17T20:18:42+03:00</lastmod>
 	</url>
 	<url>
 		<loc>https://gladysheva-art.ru/img/art/preview/Magic%20Swamp.webp</loc>
@@ -306,11 +310,11 @@
 	</url>
 	<url>
 		<loc>https://gladysheva-art.ru/img/art/preview/Pool.webp</loc>
-		<lastmod>2026-10-17T20:18:04+03:00</lastmod>
+		<lastmod>2026-10-17T20:18:42+03:00</lastmod>
 	</url>
 	<url>
 		<loc>https://gladysheva-art.ru/img/art/preview/Pool_middle.webp</loc>
-		<lastmod>2026-10-17T20:18:04+03:00</lastmod>
+		<lastmod>2026-10-17T20:18:42+03:00</lastmod>
 	</url>
 	<url>
 		<loc>https://gladysheva-art.ru/img/art/preview/Rejections.webp</loc>
@@ -423,6 +427,14 @@
 	<url>
 		<loc>https://gladysheva-art.ru/img/art/preview/Unappreciated_middle.webp</loc>
 		<lastmod>2025-05-03T13:47:29+03:00</lastmod>
+	</url>
+	<url>
+		<loc>https://gladysheva-art.ru/img/art/preview/Usage.webp</loc>
+		<lastmod>2026-11-03T13:02:05+03:00</lastmod>
+	</url>
+	<url>
+		<loc>https://gladysheva-art.ru/img/art/preview/Usage_middle.webp</loc>
+		<lastmod>2026-11-03T13:02:05+03:00</lastmod>
 	</url>
 	<url>
 		<loc>https://gladysheva-art.ru/img/art/preview/Wings.webp</loc>
